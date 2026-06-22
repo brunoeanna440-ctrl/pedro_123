@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Time - Salão de Beleza</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fffaf5;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(45deg,#f8c8dc,#e9d5ff);
+    padding:20px;
+    text-align:center;
+    color:#6b2177;
+}
+
+section{
+    padding:40px 20px;
+}
+
+h2{
+    color:#8a2be2;
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.login{
+    max-width:400px;
+    margin:auto;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#d63384;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b0256f;
+}
+
+.password-container{
+    position:relative;
+}
+
+.eye{
+    position:absolute;
+    right:15px;
+    top:20px;
+    cursor:pointer;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th, table td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+table th{
+    background:#f8c8dc;
+}
+
+.profissional{
+    border-left:5px solid #d63384;
+}
+
+.disponivel{
+    color:green;
+}
+
+.indisponivel{
+    color:red;
+}
+
+footer{
+    background:#6b2177;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    max-width:900px;
+    border-radius:15px;
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:none;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💜 Beauty Time</h1>
+    <p>Seu momento de beleza começa aqui</p>
+</header>
+
+<!-- LOGIN -->
+<section>
+    <div class="card login">
+        <h2>Área de Login</h2>
+
+        <input type="email" placeholder="E-mail">
+
+        <div class="password-container">
+            <input type="password" id="senha" placeholder="Senha">
+            <span class="eye" onclick="mostrarSenha()">👁️</span>
+        </div>
+
+        <button>Entrar</button>
+
+        <br><br>
+
+        <a href="#">Esqueci minha senha</a>
+        <br><br>
+        <a href="#">Cadastrar-se</a>
+    </div>
+</section>
+
+<!-- WELCOME -->
+<section class="hero">
+    <h2>WELCOME - BEM VINDA AO BEAUTY TIME</h2>
+
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035" alt="Salão">
+
+    <br><br>
+
+    <p>
+        Sua beleza merece um momento especial.
+        Relaxe, cuide-se e sinta-se ainda mais linda.
+    </p>
+</section>
+
+<!-- SERVIÇOS -->
+<section>
+    <h2>💅 Serviços e Preços</h2>
+
+    <table>
+        <tr>
+            <th>Serviço</th>
+            <th>Preço</th>
+        </tr>
+
+        <tr><td>Manicure</td><td>R$ 35,00</td></tr>
+        <tr><td>Pedicure</td><td>R$ 40,00</td></tr>
+        <tr><td>Corte Feminino</td><td>R$ 60,00</td></tr>
+        <tr><td>Escova</td><td>R$ 50,00</td></tr>
+        <tr><td>Pintura</td><td>R$ 180,00</td></tr>
+        <tr><td>Sobrancelha</td><td>R$ 25,00</td></tr>
+        <tr><td>Cílios</td><td>R$ 120,00</td></tr>
+        <tr><td>Depilação a Laser</td><td>R$ 150,00</td></tr>
+        <tr><td>Spa</td><td>R$ 180,00</td></tr>
+        <tr><td>Spa Premium</td><td>R$ 350,00</td></tr>
+        <tr><td>Dia da Rainha</td><td>R$ 650,00</td></tr>
+    </table>
+</section>
+
+<!-- COMBOS -->
+<section>
+    <h2>🎁 Combos Promocionais</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Combo Princesa</h3>
+            <p>Manicure + Pedicure + Sobrancelha</p>
+            <h4>R$ 85,00</h4>
+        </div>
+
+        <div class="card">
+            <h3>Combo Glamour</h3>
+            <p>Corte + Escova + Pintura</p>
+            <h4>R$ 240,00</h4>
+        </div>
+
+        <div class="card">
+            <h3>Combo Diva</h3>
+            <p>Cílios + Sobrancelha + Spa</p>
+            <h4>R$ 280,00</h4>
+        </div>
+
+        <div class="card">
+            <h3>Combo Rainha Premium</h3>
+            <p>Todos os serviços + Brinde</p>
+            <h4>R$ 850,00</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- CUPONS -->
+<section>
+    <h2>🎟️ Cupons</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>BEAUTY10</h3>
+            <p>10% OFF</p>
+        </div>
+
+        <div class="card">
+            <h3>SPA20</h3>
+            <p>20% OFF Spa</p>
+        </div>
+
+        <div class="card">
+            <h3>CILIOS15</h3>
+            <p>15% OFF Cílios</p>
+        </div>
+
+        <div class="card">
+            <h3>RAINHA30</h3>
+            <p>30% OFF</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROFISSIONAIS -->
+<section>
+    <h2>👩 Especialistas</h2>
+
+    <div class="grid">
+
+        <div class="card profissional">
+            <h3>Ana Paula - Manicure</h3>
+            <p class="disponivel">Disponível: 09h, 10h, 14h</p>
+            <p class="indisponivel">Indisponível: 11h, 15h</p>
+        </div>
+
+        <div class="card profissional">
+            <h3>Camila Santos - Cabelos</h3>
+            <p class="disponivel">Disponível: 08h, 13h, 16h</p>
+            <p class="indisponivel">Indisponível: 10h, 14h</p>
+        </div>
+
+        <div class="card profissional">
+            <h3>Juliana Lima - Cílios</h3>
+            <p class="disponivel">Disponível: 09h30, 11h30, 17h</p>
+            <p class="indisponivel">Indisponível: 13h30</p>
+        </div>
+
+        <div class="card profissional">
+            <h3>Patrícia Souza - Spa</h3>
+            <p class="disponivel">Disponível: 10h, 15h</p>
+            <p class="indisponivel">Indisponível: 12h, 16h</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section>
+    <h2>📅 Agendamento</h2>
+
+    <div class="card">
+
+        <select>
+            <option>Escolha o Serviço</option>
+            <option>Manicure</option>
+            <option>Pedicure</option>
+            <option>Corte Feminino</option>
+            <option>Spa Premium</option>
+        </select>
+
+        <select>
+            <option>Escolha a Profissional</option>
+            <option>Ana Paula</option>
+            <option>Camila Santos</option>
+            <option>Juliana Lima</option>
+            <option>Patrícia Souza</option>
+        </select>
+
+        <input type="date">
+        <input type="time">
+
+        <button>Agendar Agora</button>
+
+    </div>
+</section>
+
+<!-- PAGAMENTO -->
+<section>
+    <h2>💳 Pagamento</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>PIX</h3>
+            <p>Pagamento instantâneo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cartão</h3>
+            <p>Crédito e Débito.</p>
+        </div>
+
+        <div class="card">
+            <h3>No Salão</h3>
+            <p>Pague presencialmente.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MAPA -->
+<section>
+    <h2>📍 Nossa Localização</h2>
+
+    <iframe
+    src="https://maps.google.com/maps?q=goiania&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+
+</section>
+
+<!-- FIDELIDADE -->
+<section>
+    <h2>🏆 Programa de Fidelidade</h2>
+
+    <div class="card">
+        <p>⭐ 100 pontos = R$10 OFF</p>
+        <p>⭐ 500 pontos = Spa Grátis</p>
+        <p>⭐ 1000 pontos = Dia da Rainha 50% OFF</p>
+    </div>
+</section>
+
+<footer>
+    <h3>Beauty Time</h3>
+    <p>📞 (62) 99999-9999</p>
+    <p>📧 contato@beautytime.com</p>
+    <p>© 2026 Beauty Time - Todos os direitos reservados</p>
+</footer>
+
+<script>
+function mostrarSenha() {
+    var senha = document.getElementById("senha");
+
+    if (senha.type === "password") {
+        senha.type = "text";
+    } else {
+        senha.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>
